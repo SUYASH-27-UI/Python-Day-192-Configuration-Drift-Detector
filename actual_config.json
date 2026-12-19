@@ -1,0 +1,14 @@
+
+{
+    "server": {
+        "port": 3000,
+        "host": "localhost",
+        "debug": true
+    },
+    "database": {
+        "name": "company"
+    },
+    "cache": {
+        "enabled": true
+    }
+}
