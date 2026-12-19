@@ -1,0 +1,12 @@
+
+{
+    "server": {
+        "port": 8080,
+        "host": "localhost",
+        "debug": false
+    },
+    "database": {
+        "name": "company",
+        "pool_size": 10
+    }
+}
